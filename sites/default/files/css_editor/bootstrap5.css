@@ -1,0 +1,304 @@
+/* --- Theme vars --- */
+:root {
+  --bg: #f5f5f5;
+  --text: #000;
+  --green: #28a745;
+  --green-dark: #218838;
+}
+
+/* --- Slide layout (Grid = consistent columns) --- */
+.slick-slide-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px;                 /* closer spacing */
+  padding: 22px 70px;        /* tight outer padding */
+  background: var(--bg);
+}
+
+/* Hide any Drupal field labels that leak in (e.g., "Image") */
+.slick-slide-content .field__label { display: none; }
+
+/* --- Text column --- */
+.slide-text {
+  color: var(--text);
+  max-width: 640px;          /* keeps line length similar between slides */
+}
+.slide-title {
+  margin: 0 0 10px;
+  line-height: 1.2;
+  font-weight: 800;
+  font-size: clamp(22px, 3.5vw, 40px);
+}
+.slide-body {
+  margin: 0 0 14px;
+  line-height: 1.55;
+  font-size: clamp(14px, 1.6vw, 18px);
+  opacity: 0.95;
+}
+
+/* --- Button (compact) --- */
+.slide-button,
+.slide-button a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--green);
+  color: #fff;
+  padding: 8px 16px;         /* compact as requested */
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1;
+  transition: background-color .2s ease, transform .08s ease;
+  white-space: nowrap;
+}
+.slide-button:hover,
+.slide-button a:hover { background: var(--green-dark); }
+.slide-button:active,
+.slide-button a:active { transform: translateY(1px); }
+
+/* Remove any stray default spacing if the button is a wrapper element */
+.slide-button { margin: 0; padding: 0; }
+
+/* --- Image column: enforce a consistent visual box --- */
+.slide-image {
+  /* A responsive, consistent image box height for ALL slides */
+  height: clamp(240px, 32vw, 360px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* image to the right */
+  overflow: hidden;          /* hide overflow from large sources */
+}
+
+/* Normalize figure/picture wrappers Drupal may output */
+.slide-image figure,
+.slide-image picture {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Image should fill the box but never distort */
+.slide-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;        /* keeps aspect ratio; identical visual size */
+  display: block;
+}
+
+/* --- Responsive tweaks --- */
+@media (max-width: 992px) {
+  .slick-slide-content {
+    gap: 16px;
+    padding: 18px 22px;
+  }
+  .slide-image {
+    height: clamp(220px, 40vw, 320px);
+  }
+}
+
+@media (max-width: 768px) {
+  .slick-slide-content {
+    grid-template-columns: 1fr;  /* stack */
+    text-align: center;
+  }
+  .slide-text { margin: 0 auto; }
+  .slide-image {
+    justify-content: center;
+    height: clamp(200px, 55vw, 320px);
+  }
+  .slide-image img { width: 100%; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.main-menu {
+  display: flex;
+  align-items: center; /* vertical alignment */
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-menu li {
+  position: relative;
+}
+
+/* Style for all links except the last item */
+.main-menu li:not(:last-child) a {
+  position: relative; /* anchor becomes positioning reference */
+  display: inline-block; /* shrink-wrap to text width */
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+}
+
+.main-menu li:not(:last-child) a:hover {
+  color: #28a745;
+}
+
+/* Underline only below the text */
+.main-menu li:not(:last-child) a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 2px;
+  width: 0; /* start hidden */
+  background-color: #28a745;
+  transition: width 0.3s ease;
+}
+
+.main-menu li:not(:last-child) a:hover::after {
+  width: 100%; /* matches text width */
+}
+
+/* Last menu item button style */
+.main-menu li:last-child {
+  margin-left: 15px;
+}
+
+.main-menu li:last-child a {
+  background-color: #5cb85c;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  line-height: 1.2;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Card wrapper styling */
+.my-card {
+  border: 1px solid gray;
+  border-radius: 1rem;
+  background: transparent;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover lift effect */
+.my-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Center and style the icon/image */
+.my-card img {
+  display: block;
+  margin: 0 auto 1rem auto; /* center + space below */
+  max-width: 60px;          /* limit icon size */
+  height: auto;             /* keep aspect ratio */
+}
+
+/* Title styling */
+.my-card .card-header {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  border: none;
+  background: transparent;
+  color: #333;
+}
+
+/* Body text styling */
+.my-card .card-body,
+.my-card p {
+  font-size: 0.95rem;
+  color: #6c757d;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+
+
+footer.site-footer {
+  background-color: #293238; /* dark grey background */
+  color: #ffffff; /* white text */
+  font-weight: 300; /* light weight */
+  padding: 2rem 0; /* spacing */
+  margin:30px 0 0;
+}
+
+/* Make links in footer match text style */
+footer.site-footer a {
+  color: #ffffff;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+footer.site-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Headings inside footer */
+footer.site-footer h2,
+footer.site-footer h3,
+footer.site-footer h4 {
+  color: #ffffff;
+  font-weight: 300;
+}
