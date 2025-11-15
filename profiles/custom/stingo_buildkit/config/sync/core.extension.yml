@@ -39,6 +39,7 @@ module:
   comment: 0
   conditional_fields: 0
   config: 0
+  config_update: 0
   contact: 0
   content_moderation: 0
   contextual: 0
@@ -87,6 +88,8 @@ module:
   event_log_track_taxonomy: 0
   event_log_track_user: 0
   event_log_track_workflows: 0
+  features: 0
+  features_ui: 0
   field: 0
   field_group: 0
   field_permissions: 0
@@ -164,7 +167,7 @@ module:
   eca_form: 1
   views: 10
   paragraphs: 11
-  stingo_buildkit: 0
+  stingo_buildkit: 1000
 theme:
   olivero: 0
   claro: 0

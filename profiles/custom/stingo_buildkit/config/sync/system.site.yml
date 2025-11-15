@@ -1,9 +1,6 @@
 _core:
   default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
 langcode: en
-#uuid: 03835cc1-eaa9-4044-acce-087da3acc0e5
-#name: Sukuna
-#mail: noreplY@ncbs.res.in
 slogan: ''
 page:
   403: ''

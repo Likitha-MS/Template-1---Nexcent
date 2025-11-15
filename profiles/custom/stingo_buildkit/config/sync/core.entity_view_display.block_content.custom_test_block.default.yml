@@ -1,0 +1,22 @@
+uuid: c4e6c0f0-64d8-420d-a0c6-8afb17d008f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_test_block
+    - field.field.block_content.custom_test_block.field_custom_test_block_text_fie
+id: block_content.custom_test_block.default
+targetEntityType: block_content
+bundle: custom_test_block
+mode: default
+content:
+  field_custom_test_block_text_fie:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

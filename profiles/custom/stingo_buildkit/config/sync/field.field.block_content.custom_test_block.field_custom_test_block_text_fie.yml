@@ -1,0 +1,19 @@
+uuid: 264c78a5-adbb-401d-8772-8efbc30c2003
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_test_block
+    - field.storage.block_content.field_custom_test_block_text_fie
+id: block_content.custom_test_block.field_custom_test_block_text_fie
+field_name: field_custom_test_block_text_fie
+entity_type: block_content
+bundle: custom_test_block
+label: 'custom test block text field'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

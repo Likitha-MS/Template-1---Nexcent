@@ -289,6 +289,15 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
+        'drupal/config_update' => array(
+            'pretty_version' => '2.0.0-alpha4',
+            'version' => '2.0.0.0-alpha4',
+            'reference' => '2.0.0-alpha4',
+            'type' => 'drupal-module',
+            'install_path' => __DIR__ . '/../../modules/contrib/config_update',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
         'drupal/core' => array(
             'pretty_version' => '10.5.1',
             'version' => '10.5.1.0',
@@ -565,6 +574,15 @@
             'reference' => '4.0.2',
             'type' => 'drupal-module',
             'install_path' => __DIR__ . '/../../modules/contrib/events_log_track',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'drupal/features' => array(
+            'pretty_version' => '3.16.0',
+            'version' => '3.16.0.0',
+            'reference' => '8.x-3.16',
+            'type' => 'drupal-module',
+            'install_path' => __DIR__ . '/../../modules/contrib/features',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
@@ -1051,8 +1069,8 @@
         'psr/container-implementation' => array(
             'dev_requirement' => false,
             'provided' => array(
-                0 => '^1.0',
-                1 => '1.1|2.0',
+                0 => '1.1|2.0',
+                1 => '^1.0',
             ),
         ),
         'psr/event-dispatcher' => array(

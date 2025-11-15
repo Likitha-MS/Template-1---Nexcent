@@ -1,0 +1,36 @@
+uuid: 14b0b510-227d-419c-b6e4-1ae18584eb5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_test_block
+    - field.field.block_content.custom_test_block.field_custom_test_block_text_fie
+id: block_content.custom_test_block.default
+targetEntityType: block_content
+bundle: custom_test_block
+mode: default
+content:
+  field_custom_test_block_text_fie:
+    type: string_textfield
+    weight: 26
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+hidden: {  }

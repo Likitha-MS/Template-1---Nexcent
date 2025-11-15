@@ -1,0 +1,11 @@
+uuid: 2ba19373-291e-4048-9394-f68cb002a496
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_test_block
+id: block_content.custom_test_block
+target_entity_type_id: block_content
+target_bundle: custom_test_block
+default_langcode: site_default
+language_alterable: false

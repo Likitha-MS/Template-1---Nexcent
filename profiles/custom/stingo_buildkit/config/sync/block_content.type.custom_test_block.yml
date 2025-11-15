@@ -1,0 +1,8 @@
+uuid: c625ed3d-7e74-42b8-af55-9cb8644c606d
+langcode: en
+status: true
+dependencies: {  }
+id: custom_test_block
+label: 'Custom Test Block'
+revision: false
+description: null

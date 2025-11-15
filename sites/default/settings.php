@@ -286,7 +286,7 @@ $databases = [];
  *   $settings['hash_salt'] = file_get_contents('/home/example/salt.txt');
  * @endcode
  */
-$settings['hash_salt'] = 'U3nOm-ue1mm9gR-J_2zpDLfIVRAAXzHODEgvVmYGi_mmqvN4TrIqbR_I3WVpwfD3wYg4rTgOWg';
+$settings['hash_salt'] = 'dp7vnRy8W9KO9-CVnXzTkIaIwMP9B6g8c4ctNVo92Voka9rOIZT5LRB1XPGunKiYuquZKDY2AQ';
 
 /**
  * Deployment identifier.
@@ -889,24 +889,12 @@ $settings['migrate_node_migrate_type_classic'] = FALSE;
  * Keep this code block at the end of this file to take full effect.
  */
 #
-# if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
-#   include $app_root . '/' . $site_path . '/settings.local.php';
-# }
+ if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
+   include $app_root . '/' . $site_path . '/settings.local.php';
+ }
 
 $config['system.logging']['error_level'] = 'all';
 // Set the syslog ident for Seperate  logs
 $config['syslog.settings']['identity'] = 'EnterName/key';
 
-$databases['default']['default'] = array (
-  'database' => 'Sukuna',
-  'username' => 'admin',
-  'password' => 'admin',
-  'prefix' => '',
-  'host' => 'localhost',
-  'port' => 3306,
-  'isolation_level' => 'READ COMMITTED',
-  'driver' => 'mysql',
-  'namespace' => 'Drupal\\mysql\\Driver\\Database\\mysql',
-  'autoload' => 'core/modules/mysql/src/Driver/Database/mysql/',
-);
 $settings['config_sync_directory'] = 'profiles/custom/stingo_buildkit/config/sync';
